@@ -2,5 +2,3 @@ print("heloo")
 
 for i in range(5):
     print("Hello, World!")
-    
-print("Hello, World!")
